@@ -20,7 +20,8 @@ function buildUrl() {
     return 'https://facebook.com';
   }
 
-  const base = 'https://facebook.com';
+  const base = 'https://facebook.com' + '/marketplace/';
+
   // encodeURIComponent safely formats the area ID for a web address
   const path = encodeURIComponent((marketplaceId.value || '').trim()) + '/search';
 
