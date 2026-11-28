@@ -1,22 +1,24 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Facebook Marketplace URL Builder — Tiny</title>
 </head>
-  <!-- Links our external stylesheet so HTML structure stays separate from visual styling -->
-  <link rel="stylesheet" href="style.css" />
+<!-- Links our external stylesheet so HTML structure stays separate from visual styling -->
+<link rel="stylesheet" href="style.css" />
+
 <body>
   <div class="card">
     <h3>Facebook Marketplace URL builder (with locations, radius & condition)</h3>
 
     <label>Choose Marketplace area</label>
     <select id="marketplaceId">
-      <option value="108700782494847">Bristol</option>
-      <option value="123456789012345">Bath</option>
-      <option value="234567890123456">Weston-super-Mare</option>
-      <option value="108132799207869">Keynsham</option>
+      <option value="bristol">Bristol</option>
+      <option value="bath-england">Bath</option>
+      <option value="weston-super-mare-england">Weston-super-Mare</option>
+      <option value="keynsham-england">Keynsham</option>
     </select>
 
     <label>Search radius (km)</label>
@@ -29,7 +31,8 @@
       <option value="30">30 km</option>
     </select>
 
-    <label>Search query <small style="display:block;color:#666;">Tip: use commas for multiple keywords to perform fuzzy search, e.g., bike, wheels, frame</small></label>
+    <label>Search query <small style="display:block;color:#666;">Tip: use commas for multiple keywords to perform fuzzy
+        search, e.g., bike, wheels, frame</small></label>
     <input id="query" type="text" value="" />
 
     <div class="row">
@@ -70,9 +73,11 @@
     <label>Resulting URL</label>
     <pre id="result"></pre>
 
-    <p><small>Tip: select your area, radius, condition, then paste the link into Facebook to open the Marketplace search.</small></p>
+    <p><small>Tip: select your area, radius, condition, then paste the link into Facebook to open the Marketplace
+        search.</small></p>
   </div>
-    <!-- Loads external JavaScript after the HTML form elements exist on the page -->
+  <!-- Loads external JavaScript after the HTML form elements exist on the page -->
   <script src="script.js"></script>
 </body>
+
 </html>
